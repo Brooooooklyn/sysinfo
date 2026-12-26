@@ -536,7 +536,7 @@ __metadata:
     "@napi-rs/cli": "npm:^3.0.3"
     ava: "npm:^8.0.0"
     oxlint: "npm:^1.8.0"
-    systeminformation: "npm:^5.27.7"
+    systeminformation: "npm:^6.0.0"
   languageName: unknown
   linkType: soft
 
@@ -2472,12 +2472,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"systeminformation@npm:^5.27.7":
-  version: 5.27.7
-  resolution: "systeminformation@npm:5.27.7"
+"systeminformation@npm:^6.0.0":
+  version: 6.4.0
+  resolution: "systeminformation@npm:6.4.0"
   bin:
-    systeminformation: lib/cli.js
-  checksum: 10c0/92a9f3a2f37e135422da745be8e51984d66ae4c411e3d5c0ffdab9aef5cd8abc45d0d476bfa28c4bfee30a6e73722649544a88c4b6fa82b426c291adbfcdd8f9
+    systeminformation: dist/cli.js
+  checksum: 10c0/f55a7fb7060d2031e540f831497150b5f505002644365b17c6def876bc86786da6884402930cd1d370c195bbe7e7c38e3727e8d38c6e2352f74785d0b5452c2b
   conditions: (os=darwin | os=linux | os=win32 | os=freebsd | os=openbsd | os=netbsd | os=sunos | os=android)
   languageName: node
   linkType: hard
